@@ -4,184 +4,93 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Sri Lanka Rubber Auction Prices</title>
+<link rel="stylesheet" href="assets/dash.css" />
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script src="assets/dash.js"></script>
 <style>
-  :root {
-    --bg: #0f1512;
-    --panel: #161f1a;
-    --border: #263229;
-    --text: #e8efe9;
-    --muted: #8fa596;
-    --accent: #4caf7d;
-    --warn: #d9a441;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    padding: 24px 16px 60px;
-  }
-  .wrap { max-width: 980px; margin: 0 auto; }
-  h1 { font-size: 1.5rem; margin-bottom: 4px; }
-  .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
-  .panel {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 16px;
-    margin-bottom: 20px;
-  }
-  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-  .chip {
-    border: 1px solid var(--border);
-    background: transparent;
-    color: var(--text);
-    padding: 6px 12px;
-    border-radius: 999px;
-    font-size: 0.85rem;
-    cursor: pointer;
-  }
-  .chip.active { background: var(--accent); border-color: var(--accent); color: #06140c; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
-  th { color: var(--muted); font-weight: 600; }
-  .review-tag {
-    display: inline-block;
-    font-size: 0.72rem;
-    background: var(--warn);
-    color: #241a03;
-    padding: 2px 8px;
-    border-radius: 999px;
-    margin-left: 8px;
-  }
-  .empty { color: var(--muted); padding: 20px 4px; }
-  .source-link { color: var(--accent); }
-  canvas { max-height: 380px; }
+  .review-tag { display:inline-block; font-size:.72rem; background:var(--warn); color:#241a03; padding:2px 8px; border-radius:999px; margin-left:8px; }
 </style>
 </head>
 <body>
+<nav class="top">
+  <a href="./" class="active">Rubber</a>
+  <a href="tea/">Tea</a>
+  <a href="coconut/">Coconut</a>
+</nav>
 <div class="wrap">
   <h1>Sri Lanka Rubber Auction Prices</h1>
   <div class="sub">
-    Source: <a class="source-link" href="https://www.rrisl.gov.lk/price_e.php?last=3" target="_blank">Rubber Research Institute of Sri Lanka</a>
-    — updates automatically after each auction
+    Source: <a href="https://www.rrisl.gov.lk/price_e.php?last=3" target="_blank" rel="noopener">Rubber Research Institute of Sri Lanka</a>
+    — average price per grade (Rs/kg), updates automatically after each auction.
   </div>
 
   <div class="panel">
-    <div class="controls" id="gradeChips"></div>
-    <canvas id="priceChart"></canvas>
+    <div class="row">
+      <h2 style="margin:0">Average price by grade (Rs/kg)</h2>
+      <div class="chips" id="range"></div>
+    </div>
+    <div class="chips" id="gradeChips" style="margin-bottom:12px"></div>
+    <div class="chart-box"><canvas id="priceChart"></canvas></div>
   </div>
 
   <div class="panel">
-    <h2 style="margin-top:0; font-size:1.1rem;">Latest auction</h2>
+    <h2>Latest auction</h2>
     <div id="latestTable"></div>
   </div>
 
   <div class="panel">
-    <h2 style="margin-top:0; font-size:1.1rem;">All auctions</h2>
-    <div id="historyTable"></div>
+    <h2>All auctions</h2>
+    <div class="table-scroll" id="historyTable"></div>
   </div>
 </div>
 
 <script>
-async function loadData() {
-  const res = await fetch('data/prices.json', { cache: 'no-store' });
-  return res.json();
-}
+const charts = {};
+let rows = [], grades = [], range = 'ALL';
+const active = new Set();
 
-function collectGrades(entries) {
-  const grades = new Set();
-  entries.forEach(e => Object.keys(e.grades || {}).forEach(g => grades.add(g)));
-  return Array.from(grades).sort();
-}
-
-const palette = ['#4caf7d', '#4c8daf', '#af4c7d', '#af8d4c', '#7d4caf', '#4caf4c'];
-
-function renderChart(entries, grades, activeGrades) {
-  const ctx = document.getElementById('priceChart').getContext('2d');
-  const labels = entries.map(e => e.date);
-  const datasets = grades
-    .filter(g => activeGrades.has(g))
-    .map((g, i) => ({
-      label: g,
-      data: entries.map(e => (e.grades && e.grades[g] !== undefined) ? e.grades[g] : null),
-      borderColor: palette[i % palette.length],
-      backgroundColor: palette[i % palette.length],
-      spanGaps: true,
-      tension: 0.25,
-    }));
-
-  if (window._chart) window._chart.destroy();
-  window._chart = new Chart(ctx, {
+function render() {
+  const r = filterRange(rows, range);
+  drawChart(charts, 'priceChart', {
     type: 'line',
-    data: { labels, datasets },
-    options: {
-      responsive: true,
-      interaction: { mode: 'index', intersect: false },
-      scales: {
-        x: { ticks: { color: '#8fa596' }, grid: { color: '#263229' } },
-        y: { ticks: { color: '#8fa596' }, grid: { color: '#263229' } },
-      },
-      plugins: {
-        legend: { labels: { color: '#e8efe9' } },
-      },
-    },
+    data: { labels: r.map(e => e.date), datasets: grades.filter(g => active.has(g)).map(g => {
+      const c = PALETTE[grades.indexOf(g) % PALETTE.length];
+      return { label: g, data: r.map(e => e.grades?.[g] ?? null), borderColor: c, backgroundColor: c, spanGaps: true };
+    }) },
+    options: baseOptions('Rs/kg'),
   });
 }
 
-function renderChips(grades, activeGrades, entries) {
-  const el = document.getElementById('gradeChips');
-  el.innerHTML = '';
-  grades.forEach(g => {
-    const btn = document.createElement('button');
-    btn.className = 'chip' + (activeGrades.has(g) ? ' active' : '');
-    btn.textContent = g;
-    btn.onclick = () => {
-      if (activeGrades.has(g)) activeGrades.delete(g); else activeGrades.add(g);
-      renderChips(grades, activeGrades, entries);
-      renderChart(entries, grades, activeGrades);
-    };
-    el.appendChild(btn);
-  });
-}
+(async function () {
+  let data;
+  try { data = await loadJson('data/prices.json'); } catch (e) { data = { entries: [] }; }
+  rows = (data.entries || []).map(e => ({ ...e }));
+  const all = new Set();
+  rows.forEach(e => Object.keys(e.grades || {}).forEach(g => all.add(g)));
+  grades = [...all].sort();
+  ['LATEX CREPE 1', 'LATEX CREPE 2', 'SC.CR 1X(BR)', 'RIBBED SMOKED SHEET 1']
+    .filter(g => all.has(g)).forEach(g => active.add(g));
+  if (!active.size) grades.slice(0, 4).forEach(g => active.add(g));
 
-function renderLatestTable(entry) {
-  const el = document.getElementById('latestTable');
-  if (!entry) { el.innerHTML = '<div class="empty">No auction data yet.</div>'; return; }
-  const rows = Object.entries(entry.grades || {})
-    .map(([g, v]) => `<tr><td>${g}</td><td>${v}</td></tr>`)
-    .join('');
-  const reviewTag = entry.needs_review ? '<span class="review-tag">needs review</span>' : '';
-  el.innerHTML = `
-    <div style="margin-bottom:8px;">Auction date: <strong>${entry.date}</strong>${reviewTag}</div>
-    ${rows ? `<table><thead><tr><th>Grade</th><th>Price</th></tr></thead><tbody>${rows}</tbody></table>`
-           : '<div class="empty">No rows parsed from this week\'s image yet — check the raw scan.</div>'}
-  `;
-}
+  const last = rows[rows.length - 1];
+  const lt = document.getElementById('latestTable');
+  if (!last) lt.innerHTML = '<div class="empty">No auction data yet.</div>';
+  else {
+    const prev = rows[rows.length - 2];
+    const body = Object.entries(last.grades || {}).map(([g, v]) =>
+      `<tr><td>${g}</td><td>${fmt(v, 2)}</td><td>${pctHtml(pctChange(v, prev?.grades?.[g]))}</td></tr>`).join('');
+    lt.innerHTML = `<div style="margin-bottom:8px">Auction date: <strong>${last.date}</strong>${last.needs_review ? '<span class="review-tag">needs review</span>' : ''}</div>` +
+      (body ? `<table><thead><tr><th>Grade</th><th>Avg Rs/kg</th><th>vs previous</th></tr></thead><tbody>${body}</tbody></table>`
+            : '<div class="empty">No rows parsed from this week\'s image — check the raw scan.</div>');
+  }
+  document.getElementById('historyTable').innerHTML = rows.length
+    ? `<table><thead><tr><th>Date</th><th>Grades parsed</th></tr></thead><tbody>${[...rows].reverse().map(e =>
+        `<tr><td>${e.date}</td><td>${Object.keys(e.grades || {}).length}${e.needs_review ? '<span class="review-tag">needs review</span>' : ''}</td></tr>`).join('')}</tbody></table>`
+    : '<div class="empty">No auctions recorded yet.</div>';
 
-function renderHistoryTable(entries) {
-  const el = document.getElementById('historyTable');
-  if (!entries.length) { el.innerHTML = '<div class="empty">No auctions recorded yet.</div>'; return; }
-  const rows = [...entries].reverse().map(e => {
-    const reviewTag = e.needs_review ? '<span class="review-tag">needs review</span>' : '';
-    const gradeCount = Object.keys(e.grades || {}).length;
-    return `<tr><td>${e.date}</td><td>${gradeCount} grades parsed${reviewTag}</td></tr>`;
-  }).join('');
-  el.innerHTML = `<table><thead><tr><th>Date</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table>`;
-}
-
-(async function init() {
-  const data = await loadData();
-  const entries = data.entries || [];
-  const grades = collectGrades(entries);
-  const activeGrades = new Set(grades.slice(0, 4)); // show first few by default
-
-  renderChips(grades, activeGrades, entries);
-  renderChart(entries, grades, activeGrades);
-  renderLatestTable(entries[entries.length - 1]);
-  renderHistoryTable(entries);
+  rangeButtons(document.getElementById('range'), range, r => { range = r; render(); });
+  toggleChips(document.getElementById('gradeChips'), grades, active, render);
+  render();
 })();
 </script>
 </body>

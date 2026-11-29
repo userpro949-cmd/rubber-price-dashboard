@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tea Auction Prices</title>
+<link rel="stylesheet" href="../assets/dash.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script src="../assets/dash.js"></script>
+</head>
+<body>
+<nav class="top">
+  <a href="../">Rubber</a>
+  <a href="../tea/" class="active">Tea</a>
+  <a href="../coconut/">Coconut</a>
+</nav>
+<div class="wrap">
+  <h1>Colombo Tea Auction — Weekly Averages</h1>
+  <div class="sub" id="sub">Loading…</div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="panel">
+    <div class="row">
+      <h2 style="margin:0">Average price by elevation (Rs/kg)</h2>
+      <div class="chips" id="range"></div>
+    </div>
+    <div class="chips" id="segments" style="margin-bottom:12px"></div>
+    <div class="chart-box"><canvas id="priceChart"></canvas></div>
+  </div>
+
+  <div class="panel">
+    <h2>Quantity sold ('000 kg)</h2>
+    <div class="chart-box short"><canvas id="volChart"></canvas></div>
+  </div>
+
+  <div class="panel">
+    <h2>Recent sales</h2>
+    <div class="table-scroll" id="table"></div>
+  </div>
+  <div class="foot">High Grown = above 1,200 m, Medium = 600–1,200 m, Low = below 600 m. Low Grown is the largest segment by volume.</div>
+</div>
+
+<script>
+const SEG = ['High Grown', 'Medium Grown', 'Low Grown', 'Total'];
+const charts = {};
+let rows = [], range = '1Y';
+const active = new Set(SEG);
+
+function render() {
+  const r = filterRange(rows, range);
+  const labels = r.map(x => x.date);
+  drawChart(charts, 'priceChart', {
+    type: 'line',
+    data: { labels, datasets: SEG.filter(s => active.has(s)).map(s => ({
+      label: s, data: r.map(x => x.prices[s]),
+      borderColor: PALETTE[SEG.indexOf(s)], backgroundColor: PALETTE[SEG.indexOf(s)],
+      borderWidth: s === 'Total' ? 3 : 2,
+    })) },
+    options: baseOptions('Rs/kg'),
+  });
+  drawChart(charts, 'volChart', {
+    type: 'bar',
+    data: { labels, datasets: SEG.slice(0, 3).map((s, i) => ({
+      label: s, data: r.map(x => x.volumes[s]), backgroundColor: PALETTE[i], stack: 'v',
+    })) },
+    options: baseOptions("'000 kg", {
+      scales: {
+        x: { stacked: true, ticks: { color: TICK, maxTicksLimit: 10, maxRotation: 0 }, grid: { display: false } },
+        y: { stacked: true, ticks: { color: TICK }, grid: { color: GRID } },
+      },
+    }),
+  });
+}
+
+(async function () {
+  let data;
+  try { data = await loadJson('../data/tea.json'); }
+  catch (e) {
+    document.getElementById('sub').textContent =
+      'No tea data yet — run the "Update Tea & Coconut Prices" workflow in GitHub Actions.';
+    return;
+  }
+  rows = data.entries || [];
+  if (!rows.length) { document.getElementById('sub').textContent = 'No sales parsed yet.'; return; }
+
+  document.getElementById('sub').innerHTML =
+    `${rows.length} weekly sales from ${rows[0].date} to ${rows[rows.length - 1].date}. ` +
+    `Source: <a href="${data.source_url}" target="_blank" rel="noopener">Forbes &amp; Walker Tea Brokers</a> ` +
+    `(Sri Lanka Tea Board figures). Checked daily; last check ${data.updated.slice(0, 10)}.`;
+
+  const last = rows[rows.length - 1], prev = rows[rows.length - 2];
+  const yr = rowDaysBefore(rows, 365);
+  const kpi = (label, value, note) => `<div class="kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="note">${note}</div></div>`;
+  document.getElementById('kpis').innerHTML =
+    kpi('National average', 'Rs ' + fmt(last.prices.Total, 2),
+        `vs last sale ${pctHtml(pctChange(last.prices.Total, prev?.prices.Total))} · YoY ${pctHtml(pctChange(last.prices.Total, yr?.prices.Total))}`) +
+    kpi('Low Grown', 'Rs ' + fmt(last.prices['Low Grown'], 2),
+        `vs last sale ${pctHtml(pctChange(last.prices['Low Grown'], prev?.prices['Low Grown']))}`) +
+    kpi('High Grown', 'Rs ' + fmt(last.prices['High Grown'], 2),
+        `vs last sale ${pctHtml(pctChange(last.prices['High Grown'], prev?.prices['High Grown']))}`) +
+    kpi('Quantity sold', fmt(last.volumes.Total) + 'k kg',
+        `sale of ${last.date}`);
+
+  const tail = rows.slice(-12).reverse();
+  document.getElementById('table').innerHTML = `<table><thead><tr><th>Sale</th>${SEG.map(s => `<th>${s.replace(' Grown', '')} Rs/kg</th>`).join('')}<th>Qty '000 kg</th><th>Chg (Total)</th></tr></thead><tbody>${
+    tail.map((x, i) => {
+      const before = tail[i + 1];
+      return `<tr><td>${x.date}</td>${SEG.map(s => `<td>${fmt(x.prices[s], 2)}</td>`).join('')}<td>${fmt(x.volumes.Total)}</td><td>${pctHtml(before ? pctChange(x.prices.Total, before.prices.Total) : null)}</td></tr>`;
+    }).join('')}</tbody></table>`;
+
+  rangeButtons(document.getElementById('range'), range, r => { range = r; render(); });
+  toggleChips(document.getElementById('segments'), SEG, active, render);
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Coconut Auction Prices</title>
+<link rel="stylesheet" href="../assets/dash.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script src="../assets/dash.js"></script>
+</head>
+<body>
+<nav class="top">
+  <a href="../">Rubber</a>
+  <a href="../tea/">Tea</a>
+  <a href="../coconut/" class="active">Coconut</a>
+</nav>
+<div class="wrap">
+  <h1>CDA Colombo Coconut Auction</h1>
+  <div class="sub" id="sub">Loading…</div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="panel">
+    <div class="row">
+      <h2 style="margin:0">Auction average price (Rs per nut)</h2>
+      <div class="chips" id="range"></div>
+    </div>
+    <div class="chart-box"><canvas id="priceChart"></canvas></div>
+  </div>
+
+  <div class="panel">
+    <h2>Nuts offered vs traded</h2>
+    <div class="chart-box short"><canvas id="volChart"></canvas></div>
+  </div>
+
+  <div class="panel">
+    <div class="row">
+      <h2 style="margin:0">Related prices (CDA daily bulletin, midpoint of quoted range)</h2>
+      <select id="product"></select>
+    </div>
+    <div class="chart-box short"><canvas id="prodChart"></canvas></div>
+  </div>
+
+  <div class="panel">
+    <h2>Recent auctions</h2>
+    <div class="table-scroll" id="table"></div>
+  </div>
+  <div class="foot">Auction price is for ex-husked nuts, published by CDA as Rs per 1,000 nuts; shown here per nut. Sell-through = nuts traded ÷ nuts offered.</div>
+</div>
+
+<script>
+const charts = {};
+let auctions = [], bulletins = [], range = 'ALL', product = null;
+
+function render() {
+  const a = filterRange(auctions, range);
+  const labels = a.map(x => x.date);
+  drawChart(charts, 'priceChart', {
+    type: 'line',
+    data: { labels, datasets: [{
+      label: 'Avg Rs/nut', data: a.map(x => x.avg_per_1000 / 1000),
+      borderColor: PALETTE[0], backgroundColor: PALETTE[0], borderWidth: 3,
+    }] },
+    options: baseOptions('Rs per nut'),
+  });
+  drawChart(charts, 'volChart', {
+    type: 'bar',
+    data: { labels, datasets: [
+      { label: 'Offered', data: a.map(x => x.offered ?? null), backgroundColor: '#3d5a48' },
+      { label: 'Traded', data: a.map(x => x.traded ?? null), backgroundColor: PALETTE[0] },
+    ] },
+    options: baseOptions('nuts', { scales: {
+      x: { ticks: { color: TICK, maxTicksLimit: 10, maxRotation: 0 }, grid: { display: false } },
+      y: { ticks: { color: TICK, callback: v => fmt(v) }, grid: { color: GRID } },
+    } }),
+  });
+  const b = filterRange(bulletins, range).filter(x => x.values[product] != null);
+  drawChart(charts, 'prodChart', {
+    type: 'line',
+    data: { labels: b.map(x => x.date), datasets: [{
+      label: product, data: b.map(x => x.values[product]),
+      borderColor: PALETTE[1], backgroundColor: PALETTE[1],
+    }] },
+    options: baseOptions(''),
+  });
+}
+
+(async function () {
+  let data;
+  try { data = await loadJson('../data/coconut.json'); }
+  catch (e) {
+    document.getElementById('sub').textContent =
+      'No coconut data yet — run the "Update Tea & Coconut Prices" workflow in GitHub Actions.';
+    return;
+  }
+  auctions = data.auctions || [];
+  bulletins = data.bulletins || [];
+  if (!auctions.length) { document.getElementById('sub').textContent = 'No auctions parsed yet.'; return; }
+
+  document.getElementById('sub').innerHTML =
+    `${auctions.length} weekly auctions from ${auctions[0].date} to ${auctions[auctions.length - 1].date}. ` +
+    `Source: <a href="${data.source_url}" target="_blank" rel="noopener">Coconut Development Authority</a> daily price bulletin. ` +
+    `Checked daily; last check ${data.updated.slice(0, 10)}.`;
+
+  const last = auctions[auctions.length - 1], prev = auctions[auctions.length - 2];
+  const yr = rowDaysBefore(auctions, 365);
+  const sell = last.offered && last.traded ? last.traded / last.offered * 100 : null;
+  const lb = bulletins[bulletins.length - 1];
+  const kpi = (label, value, note) => `<div class="kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="note">${note}</div></div>`;
+  document.getElementById('kpis').innerHTML =
+    kpi('Auction avg / nut', 'Rs ' + fmt(last.avg_per_1000 / 1000, 2),
+        `vs last auction ${pctHtml(pctChange(last.avg_per_1000, prev?.avg_per_1000))} · YoY ${pctHtml(pctChange(last.avg_per_1000, yr?.avg_per_1000))}`) +
+    kpi('Per 1,000 nuts', 'Rs ' + fmt(last.avg_per_1000), `auction of ${last.date}`) +
+    kpi('Sell-through', sell == null ? '–' : sell.toFixed(0) + '%',
+        `${fmt(last.traded)} of ${fmt(last.offered)} nuts`) +
+    (lb && lb.values['Copra (Rs/250kg)'] ? kpi('Copra (250 kg)', 'Rs ' + fmt(lb.values['Copra (Rs/250kg)']), `bulletin of ${lb.date}`) : '');
+
+  const tail = auctions.slice(-12).reverse();
+  document.getElementById('table').innerHTML = `<table><thead><tr><th>Auction</th><th>Rs / 1,000 nuts</th><th>Rs / nut</th><th>Change</th><th>Offered</th><th>Traded</th><th>Sell-through</th></tr></thead><tbody>${
+    tail.map((x, i) => {
+      const before = tail[i + 1];
+      const st = x.offered && x.traded ? (x.traded / x.offered * 100).toFixed(0) + '%' : '–';
+      return `<tr><td>${x.date}</td><td>${fmt(x.avg_per_1000, 2)}</td><td>${fmt(x.avg_per_1000 / 1000, 2)}</td><td>${pctHtml(before ? pctChange(x.avg_per_1000, before.avg_per_1000) : null)}</td><td>${fmt(x.offered)}</td><td>${fmt(x.traded)}</td><td>${st}</td></tr>`;
+    }).join('')}</tbody></table>`;
+
+  const names = [...new Set(bulletins.flatMap(x => Object.keys(x.values)))];
+  const sel = document.getElementById('product');
+  sel.innerHTML = names.map(n => `<option>${n}</option>`).join('');
+  product = names.includes('Copra (Rs/250kg)') ? 'Copra (Rs/250kg)' : names[0];
+  sel.value = product;
+  sel.onchange = () => { product = sel.value; render(); };
+
+  rangeButtons(document.getElementById('range'), range, r => { range = r; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
