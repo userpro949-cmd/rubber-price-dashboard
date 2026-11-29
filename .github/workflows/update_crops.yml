@@ -1,0 +1,43 @@
+name: Update Tea & Coconut Prices
+
+on:
+  schedule:
+    - cron: "23 7 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python packages
+        run: pip install requests pdfplumber
+      - name: Update tea prices
+        continue-on-error: true
+        run: python scripts/tea.py
+      - name: Update coconut prices
+        continue-on-error: true
+        run: python scripts/coconut.py
+      - name: Commit and push if data changed
+        run: |
+          git config user.name "price-bot"
+          git config user.email "actions@github.com"
+          git add docs/data/tea.json docs/data/coconut.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update tea & coconut prices $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          fi
