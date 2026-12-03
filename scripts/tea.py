@@ -22,6 +22,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 import pdfplumber
+from html import unescape
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -47,7 +48,7 @@ def find_pdf_links():
     html = requests.get(INDEX_URL, headers=HEADERS, timeout=60).text
     links = set()
     for href in re.findall(r'href="([^"]+\.pdf)"', html, re.IGNORECASE):
-        full = urljoin(INDEX_URL, href)
+                full = urljoin(INDEX_URL, unescape(href))
         if "weekly" in full.lower() and "average" in full.lower():
             links.add(full)
     return sorted(links)
