@@ -48,7 +48,7 @@ def find_pdf_links():
     html = requests.get(INDEX_URL, headers=HEADERS, timeout=60).text
     links = set()
     for href in re.findall(r'href="([^"]+\.pdf)"', html, re.IGNORECASE):
-                full = urljoin(INDEX_URL, unescape(href))
+        full = urljoin(INDEX_URL, unescape(href))
         if "weekly" in full.lower() and "average" in full.lower():
             links.add(full)
     return sorted(links)
