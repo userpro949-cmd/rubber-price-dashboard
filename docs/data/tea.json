@@ -3,6 +3,1162 @@
  "source_url": "https://www.forbestea.com/statistics-weekly-tea-auction-quantities-&-averages",
  "price_unit": "Rs/kg",
  "volume_unit": "'000 kg",
- "updated": "2026-12-03T09:08+00:00",
- "entries": []
+ "updated": "2026-12-03T13:31+00:00",
+ "entries": [
+  {
+   "date": "2025-01-08",
+   "prices": {
+    "High Grown": 1106.79,
+    "Medium Grown": 1018.51,
+    "Low Grown": 1289.42,
+    "Total": 1209.1
+   },
+   "volumes": {
+    "High Grown": 651.0,
+    "Medium Grown": 627.0,
+    "Low Grown": 2318.0,
+    "Total": 3596.0
+   }
+  },
+  {
+   "date": "2025-01-22",
+   "prices": {
+    "High Grown": 1118.14,
+    "Medium Grown": 1053.15,
+    "Low Grown": 1285.86,
+    "Total": 1217.12
+   },
+   "volumes": {
+    "High Grown": 1028.0,
+    "Medium Grown": 1028.0,
+    "Low Grown": 3933.0,
+    "Total": 5989.0
+   }
+  },
+  {
+   "date": "2025-02-05",
+   "prices": {
+    "High Grown": 1095.64,
+    "Medium Grown": 1026.38,
+    "Low Grown": 1231.92,
+    "Total": 1175.61
+   },
+   "volumes": {
+    "High Grown": 810.0,
+    "Medium Grown": 768.0,
+    "Low Grown": 3187.0,
+    "Total": 4765.0
+   }
+  },
+  {
+   "date": "2025-02-19",
+   "prices": {
+    "High Grown": 1116.2,
+    "Medium Grown": 1040.41,
+    "Low Grown": 1228.93,
+    "Total": 1176.75
+   },
+   "volumes": {
+    "High Grown": 911.0,
+    "Medium Grown": 799.0,
+    "Low Grown": 3146.0,
+    "Total": 4856.0
+   }
+  },
+  {
+   "date": "2025-03-11",
+   "prices": {
+    "High Grown": 1173.64,
+    "Medium Grown": 1072.87,
+    "Low Grown": 1261.9,
+    "Total": 1213.87
+   },
+   "volumes": {
+    "High Grown": 804.0,
+    "Medium Grown": 704.0,
+    "Low Grown": 2740.0,
+    "Total": 4248.0
+   }
+  },
+  {
+   "date": "2025-03-19",
+   "prices": {
+    "High Grown": 1154.94,
+    "Medium Grown": 1070.43,
+    "Low Grown": 1256.75,
+    "Total": 1202.97
+   },
+   "volumes": {
+    "High Grown": 880.0,
+    "Medium Grown": 724.0,
+    "Low Grown": 2569.0,
+    "Total": 4173.0
+   }
+  },
+  {
+   "date": "2025-03-26",
+   "prices": {
+    "High Grown": 1132.21,
+    "Medium Grown": 1090.01,
+    "Low Grown": 1259.02,
+    "Total": 1204.58
+   },
+   "volumes": {
+    "High Grown": 793.0,
+    "Medium Grown": 778.0,
+    "Low Grown": 2692.0,
+    "Total": 4263.0
+   }
+  },
+  {
+   "date": "2025-04-02",
+   "prices": {
+    "High Grown": 1118.45,
+    "Medium Grown": 1044.86,
+    "Low Grown": 1216.09,
+    "Total": 1163.91
+   },
+   "volumes": {
+    "High Grown": 841.0,
+    "Medium Grown": 829.0,
+    "Low Grown": 2624.0,
+    "Total": 4294.0
+   }
+  },
+  {
+   "date": "2025-04-08",
+   "prices": {
+    "High Grown": 1109.95,
+    "Medium Grown": 1068.42,
+    "Low Grown": 1263.83,
+    "Total": 1193.47
+   },
+   "volumes": {
+    "High Grown": 959.0,
+    "Medium Grown": 1107.0,
+    "Low Grown": 3107.0,
+    "Total": 5173.0
+   }
+  },
+  {
+   "date": "2025-04-29",
+   "prices": {
+    "High Grown": 1077.79,
+    "Medium Grown": 1067.56,
+    "Low Grown": 1270.81,
+    "Total": 1188.33
+   },
+   "volumes": {
+    "High Grown": 1222.0,
+    "Medium Grown": 1176.0,
+    "Low Grown": 3360.0,
+    "Total": 5758.0
+   }
+  },
+  {
+   "date": "2025-05-21",
+   "prices": {
+    "High Grown": 996.83,
+    "Medium Grown": 1018.82,
+    "Low Grown": 1265.66,
+    "Total": 1166.92
+   },
+   "volumes": {
+    "High Grown": 1072.0,
+    "Medium Grown": 1112.0,
+    "Low Grown": 3514.0,
+    "Total": 5698.0
+   }
+  },
+  {
+   "date": "2025-06-11",
+   "prices": {
+    "High Grown": 1000.22,
+    "Medium Grown": 999.16,
+    "Low Grown": 1229.85,
+    "Total": 1134.64
+   },
+   "volumes": {
+    "High Grown": 1204.0,
+    "Medium Grown": 1108.0,
+    "Low Grown": 3277.0,
+    "Total": 5589.0
+   }
+  },
+  {
+   "date": "2025-06-18",
+   "prices": {
+    "High Grown": 984.97,
+    "Medium Grown": 970.41,
+    "Low Grown": 1184.09,
+    "Total": 1104.01
+   },
+   "volumes": {
+    "High Grown": 1045.0,
+    "Medium Grown": 1003.0,
+    "Low Grown": 3227.0,
+    "Total": 5276.0
+   }
+  },
+  {
+   "date": "2025-06-25",
+   "prices": {
+    "High Grown": 972.36,
+    "Medium Grown": 958.3,
+    "Low Grown": 1177.19,
+    "Total": 1090.19
+   },
+   "volumes": {
+    "High Grown": 1125.0,
+    "Medium Grown": 1096.0,
+    "Low Grown": 3186.0,
+    "Total": 5407.0
+   }
+  },
+  {
+   "date": "2025-07-08",
+   "prices": {
+    "High Grown": 1028.09,
+    "Medium Grown": 982.98,
+    "Low Grown": 1220.58,
+    "Total": 1140.15
+   },
+   "volumes": {
+    "High Grown": 1013.0,
+    "Medium Grown": 954.0,
+    "Low Grown": 3276.0,
+    "Total": 5243.0
+   }
+  },
+  {
+   "date": "2025-07-23",
+   "prices": {
+    "High Grown": 1052.45,
+    "Medium Grown": 980.62,
+    "Low Grown": 1226.17,
+    "Total": 1150.57
+   },
+   "volumes": {
+    "High Grown": 926.0,
+    "Medium Grown": 916.0,
+    "Low Grown": 3266.0,
+    "Total": 5108.0
+   }
+  },
+  {
+   "date": "2025-07-30",
+   "prices": {
+    "High Grown": 1075.57,
+    "Medium Grown": 1007.77,
+    "Low Grown": 1263.35,
+    "Total": 1183.65
+   },
+   "volumes": {
+    "High Grown": 860.0,
+    "Medium Grown": 889.0,
+    "Low Grown": 3130.0,
+    "Total": 4879.0
+   }
+  },
+  {
+   "date": "2025-08-13",
+   "prices": {
+    "High Grown": 1137.12,
+    "Medium Grown": 1015.86,
+    "Low Grown": 1261.67,
+    "Total": 1194.44
+   },
+   "volumes": {
+    "High Grown": 919.0,
+    "Medium Grown": 891.0,
+    "Low Grown": 3152.0,
+    "Total": 4962.0
+   }
+  },
+  {
+   "date": "2025-08-20",
+   "prices": {
+    "High Grown": 1131.62,
+    "Medium Grown": 1028.08,
+    "Low Grown": 1265.2,
+    "Total": 1199.89
+   },
+   "volumes": {
+    "High Grown": 866.0,
+    "Medium Grown": 823.0,
+    "Low Grown": 3070.0,
+    "Total": 4758.0
+   }
+  },
+  {
+   "date": "2025-08-27",
+   "prices": {
+    "High Grown": 1128.35,
+    "Medium Grown": 1039.68,
+    "Low Grown": 1289.61,
+    "Total": 1221.77
+   },
+   "volumes": {
+    "High Grown": 772.0,
+    "Medium Grown": 735.0,
+    "Low Grown": 3035.0,
+    "Total": 4542.0
+   }
+  },
+  {
+   "date": "2025-09-02",
+   "prices": {
+    "High Grown": 1148.16,
+    "Medium Grown": 1018.49,
+    "Low Grown": 1240.63,
+    "Total": 1188.35
+   },
+   "volumes": {
+    "High Grown": 738.0,
+    "Medium Grown": 728.0,
+    "Low Grown": 2933.0,
+    "Total": 4399.0
+   }
+  },
+  {
+   "date": "2025-09-10",
+   "prices": {
+    "High Grown": 1158.99,
+    "Medium Grown": 1036.9,
+    "Low Grown": 1277.18,
+    "Total": 1215.04
+   },
+   "volumes": {
+    "High Grown": 796.0,
+    "Medium Grown": 775.0,
+    "Low Grown": 2941.0,
+    "Total": 4512.0
+   }
+  },
+  {
+   "date": "2025-09-17",
+   "prices": {
+    "High Grown": 1174.22,
+    "Medium Grown": 1022.71,
+    "Low Grown": 1266.46,
+    "Total": 1208.35
+   },
+   "volumes": {
+    "High Grown": 832.0,
+    "Medium Grown": 767.0,
+    "Low Grown": 2940.0,
+    "Total": 4539.0
+   }
+  },
+  {
+   "date": "2025-09-24",
+   "prices": {
+    "High Grown": 1179.74,
+    "Medium Grown": 1053.41,
+    "Low Grown": 1281.06,
+    "Total": 1224.31
+   },
+   "volumes": {
+    "High Grown": 776.0,
+    "Medium Grown": 790.0,
+    "Low Grown": 2989.0,
+    "Total": 4555.0
+   }
+  },
+  {
+   "date": "2025-09-30",
+   "prices": {
+    "High Grown": 1191.07,
+    "Medium Grown": 1050.66,
+    "Low Grown": 1274.19,
+    "Total": 1217.01
+   },
+   "volumes": {
+    "High Grown": 799.0,
+    "Medium Grown": 782.0,
+    "Low Grown": 2639.0,
+    "Total": 4220.0
+   }
+  },
+  {
+   "date": "2025-10-08",
+   "prices": {
+    "High Grown": 1176.19,
+    "Medium Grown": 1028.57,
+    "Low Grown": 1235.25,
+    "Total": 1189.82
+   },
+   "volumes": {
+    "High Grown": 807.0,
+    "Medium Grown": 753.0,
+    "Low Grown": 2916.0,
+    "Total": 4476.0
+   }
+  },
+  {
+   "date": "2025-10-15",
+   "prices": {
+    "High Grown": 1157.86,
+    "Medium Grown": 1034.79,
+    "Low Grown": 1241.09,
+    "Total": 1187.41
+   },
+   "volumes": {
+    "High Grown": 850.0,
+    "Medium Grown": 856.0,
+    "Low Grown": 2903.0,
+    "Total": 4609.0
+   }
+  },
+  {
+   "date": "2025-10-22",
+   "prices": {
+    "High Grown": 1156.95,
+    "Medium Grown": 1045.02,
+    "Low Grown": 1255.57,
+    "Total": 1197.64
+   },
+   "volumes": {
+    "High Grown": 878.0,
+    "Medium Grown": 849.0,
+    "Low Grown": 2853.0,
+    "Total": 4580.0
+   }
+  },
+  {
+   "date": "2025-11-04",
+   "prices": {
+    "High Grown": 1172.47,
+    "Medium Grown": 993.41,
+    "Low Grown": 1272.14,
+    "Total": 1210.74
+   },
+   "volumes": {
+    "High Grown": 659.0,
+    "Medium Grown": 753.0,
+    "Low Grown": 3077.0,
+    "Total": 4489.0
+   }
+  },
+  {
+   "date": "2025-11-12",
+   "prices": {
+    "High Grown": 1169.39,
+    "Medium Grown": 1024.12,
+    "Low Grown": 1285.22,
+    "Total": 1223.7
+   },
+   "volumes": {
+    "High Grown": 699.0,
+    "Medium Grown": 709.0,
+    "Low Grown": 2917.0,
+    "Total": 4325.0
+   }
+  },
+  {
+   "date": "2025-11-19",
+   "prices": {
+    "High Grown": 1174.97,
+    "Medium Grown": 1049.13,
+    "Low Grown": 1296.02,
+    "Total": 1233.85
+   },
+   "volumes": {
+    "High Grown": 829.0,
+    "Medium Grown": 819.0,
+    "Low Grown": 3220.0,
+    "Total": 4868.0
+   }
+  },
+  {
+   "date": "2025-12-09",
+   "prices": {
+    "High Grown": 1201.5,
+    "Medium Grown": 1067.94,
+    "Low Grown": 1290.43,
+    "Total": 1231.05
+   },
+   "volumes": {
+    "High Grown": 928.0,
+    "Medium Grown": 966.0,
+    "Low Grown": 3116.0,
+    "Total": 5010.0
+   }
+  },
+  {
+   "date": "2025-12-16",
+   "prices": {
+    "High Grown": 1189.01,
+    "Medium Grown": 1060.7,
+    "Low Grown": 1285.88,
+    "Total": 1224.69
+   },
+   "volumes": {
+    "High Grown": 908.0,
+    "Medium Grown": 935.0,
+    "Low Grown": 3034.0,
+    "Total": 4877.0
+   }
+  },
+  {
+   "date": "2025-12-23",
+   "prices": {
+    "High Grown": 1146.98,
+    "Medium Grown": 1032.27,
+    "Low Grown": 1278.14,
+    "Total": 1207.29
+   },
+   "volumes": {
+    "High Grown": 794.0,
+    "Medium Grown": 587.0,
+    "Low Grown": 2128.0,
+    "Total": 3509.0
+   }
+  },
+  {
+   "date": "2026-01-07",
+   "prices": {
+    "High Grown": 1145.14,
+    "Medium Grown": 994.84,
+    "Low Grown": 1243.94,
+    "Total": 1183.95
+   },
+   "volumes": {
+    "High Grown": 843.0,
+    "Medium Grown": 810.0,
+    "Low Grown": 3099.0,
+    "Total": 4752.0
+   }
+  },
+  {
+   "date": "2026-01-13",
+   "prices": {
+    "High Grown": 1127.12,
+    "Medium Grown": 968.43,
+    "Low Grown": 1220.74,
+    "Total": 1159.13
+   },
+   "volumes": {
+    "High Grown": 844.0,
+    "Medium Grown": 777.0,
+    "Low Grown": 2844.0,
+    "Total": 4465.0
+   }
+  },
+  {
+   "date": "2026-01-21",
+   "prices": {
+    "High Grown": 1135.52,
+    "Medium Grown": 982.22,
+    "Low Grown": 1239.12,
+    "Total": 1178.86
+   },
+   "volumes": {
+    "High Grown": 930.0,
+    "Medium Grown": 842.0,
+    "Low Grown": 3419.0,
+    "Total": 5191.0
+   }
+  },
+  {
+   "date": "2026-01-28",
+   "prices": {
+    "High Grown": 1160.73,
+    "Medium Grown": 973.46,
+    "Low Grown": 1228.31,
+    "Total": 1173.31
+   },
+   "volumes": {
+    "High Grown": 908.0,
+    "Medium Grown": 775.0,
+    "Low Grown": 3026.0,
+    "Total": 4709.0
+   }
+  },
+  {
+   "date": "2026-02-03",
+   "prices": {
+    "High Grown": 1150.97,
+    "Medium Grown": 968.11,
+    "Low Grown": 1195.93,
+    "Total": 1153.33
+   },
+   "volumes": {
+    "High Grown": 867.0,
+    "Medium Grown": 745.0,
+    "Low Grown": 3286.0,
+    "Total": 4898.0
+   }
+  },
+  {
+   "date": "2026-02-11",
+   "prices": {
+    "High Grown": 1137.85,
+    "Medium Grown": 956.11,
+    "Low Grown": 1193.71,
+    "Total": 1147.75
+   },
+   "volumes": {
+    "High Grown": 821.0,
+    "Medium Grown": 731.0,
+    "Low Grown": 3227.0,
+    "Total": 4779.0
+   }
+  },
+  {
+   "date": "2026-02-18",
+   "prices": {
+    "High Grown": 1175.83,
+    "Medium Grown": 996.88,
+    "Low Grown": 1217.03,
+    "Total": 1173.76
+   },
+   "volumes": {
+    "High Grown": 935.0,
+    "Medium Grown": 768.0,
+    "Low Grown": 3094.0,
+    "Total": 4797.0
+   }
+  },
+  {
+   "date": "2026-02-25",
+   "prices": {
+    "High Grown": 1156.24,
+    "Medium Grown": 995.89,
+    "Low Grown": 1232.68,
+    "Total": 1177.54
+   },
+   "volumes": {
+    "High Grown": 972.0,
+    "Medium Grown": 774.0,
+    "Low Grown": 2924.0,
+    "Total": 4670.0
+   }
+  },
+  {
+   "date": "2026-03-04",
+   "prices": {
+    "High Grown": 1160.71,
+    "Medium Grown": 953.18,
+    "Low Grown": 1154.3,
+    "Total": 1127.37
+   },
+   "volumes": {
+    "High Grown": 795.0,
+    "Medium Grown": 569.0,
+    "Low Grown": 2699.0,
+    "Total": 4063.0
+   }
+  },
+  {
+   "date": "2026-03-11",
+   "prices": {
+    "High Grown": 1154.8,
+    "Medium Grown": 970.2,
+    "Low Grown": 1186.6,
+    "Total": 1145.5
+   },
+   "volumes": {
+    "High Grown": 836.0,
+    "Medium Grown": 685.0,
+    "Low Grown": 2734.0,
+    "Total": 4255.0
+   }
+  },
+  {
+   "date": "2026-03-18",
+   "prices": {
+    "High Grown": 1160.41,
+    "Medium Grown": 964.83,
+    "Low Grown": 1195.78,
+    "Total": 1153.13
+   },
+   "volumes": {
+    "High Grown": 797.0,
+    "Medium Grown": 662.0,
+    "Low Grown": 2786.0,
+    "Total": 4245.0
+   }
+  },
+  {
+   "date": "2026-03-25",
+   "prices": {
+    "High Grown": 1137.12,
+    "Medium Grown": 976.44,
+    "Low Grown": 1214.71,
+    "Total": 1167.11
+   },
+   "volumes": {
+    "High Grown": 822.0,
+    "Medium Grown": 659.0,
+    "Low Grown": 3158.0,
+    "Total": 4639.0
+   }
+  },
+  {
+   "date": "2026-03-31",
+   "prices": {
+    "High Grown": 1169.19,
+    "Medium Grown": 1007.69,
+    "Low Grown": 1215.87,
+    "Total": 1177.35
+   },
+   "volumes": {
+    "High Grown": 745.0,
+    "Medium Grown": 607.0,
+    "Low Grown": 2832.0,
+    "Total": 4184.0
+   }
+  },
+  {
+   "date": "2026-04-08",
+   "prices": {
+    "High Grown": 1169.77,
+    "Medium Grown": 1000.45,
+    "Low Grown": 1228.39,
+    "Total": 1180.86
+   },
+   "volumes": {
+    "High Grown": 803.0,
+    "Medium Grown": 742.0,
+    "Low Grown": 3002.0,
+    "Total": 4547.0
+   }
+  },
+  {
+   "date": "2026-04-22",
+   "prices": {
+    "High Grown": 1190.12,
+    "Medium Grown": 1029.45,
+    "Low Grown": 1258.33,
+    "Total": 1203.89
+   },
+   "volumes": {
+    "High Grown": 900.0,
+    "Medium Grown": 853.0,
+    "Low Grown": 2961.0,
+    "Total": 4714.0
+   }
+  },
+  {
+   "date": "2026-04-27",
+   "prices": {
+    "High Grown": 1183.83,
+    "Medium Grown": 1059.02,
+    "Low Grown": 1278.78,
+    "Total": 1217.98
+   },
+   "volumes": {
+    "High Grown": 928.0,
+    "Medium Grown": 894.0,
+    "Low Grown": 2860.0,
+    "Total": 4682.0
+   }
+  },
+  {
+   "date": "2026-05-06",
+   "prices": {
+    "High Grown": 1170.73,
+    "Medium Grown": 1056.83,
+    "Low Grown": 1230.42,
+    "Total": 1183.75
+   },
+   "volumes": {
+    "High Grown": 867.0,
+    "Medium Grown": 962.0,
+    "Low Grown": 2858.0,
+    "Total": 4687.0
+   }
+  },
+  {
+   "date": "2026-05-13",
+   "prices": {
+    "High Grown": 1149.31,
+    "Medium Grown": 1046.3,
+    "Low Grown": 1306.22,
+    "Total": 1220.67
+   },
+   "volumes": {
+    "High Grown": 1122.0,
+    "Medium Grown": 974.0,
+    "Low Grown": 2921.0,
+    "Total": 5017.0
+   }
+  },
+  {
+   "date": "2026-05-20",
+   "prices": {
+    "High Grown": 1077.89,
+    "Medium Grown": 997.28,
+    "Low Grown": 1308.12,
+    "Total": 1202.28
+   },
+   "volumes": {
+    "High Grown": 1079.0,
+    "Medium Grown": 1069.0,
+    "Low Grown": 3339.0,
+    "Total": 5487.0
+   }
+  },
+  {
+   "date": "2026-05-26",
+   "prices": {
+    "High Grown": 1080.79,
+    "Medium Grown": 963.92,
+    "Low Grown": 1308.53,
+    "Total": 1194.81
+   },
+   "volumes": {
+    "High Grown": 1016.0,
+    "Medium Grown": 992.0,
+    "Low Grown": 3032.0,
+    "Total": 5040.0
+   }
+  },
+  {
+   "date": "2026-06-03",
+   "prices": {
+    "High Grown": 1074.46,
+    "Medium Grown": 950.89,
+    "Low Grown": 1275.98,
+    "Total": 1177.46
+   },
+   "volumes": {
+    "High Grown": 874.0,
+    "Medium Grown": 974.0,
+    "Low Grown": 3155.0,
+    "Total": 5003.0
+   }
+  },
+  {
+   "date": "2026-06-10",
+   "prices": {
+    "High Grown": 1062.23,
+    "Medium Grown": 963.73,
+    "Low Grown": 1273.88,
+    "Total": 1174.46
+   },
+   "volumes": {
+    "High Grown": 1013.0,
+    "Medium Grown": 1047.0,
+    "Low Grown": 3364.0,
+    "Total": 5424.0
+   }
+  },
+  {
+   "date": "2026-06-17",
+   "prices": {
+    "High Grown": 1042.78,
+    "Medium Grown": 951.11,
+    "Low Grown": 1287.92,
+    "Total": 1178.43
+   },
+   "volumes": {
+    "High Grown": 937.0,
+    "Medium Grown": 1064.0,
+    "Low Grown": 3370.0,
+    "Total": 5371.0
+   }
+  },
+  {
+   "date": "2026-06-23",
+   "prices": {
+    "High Grown": 1050.84,
+    "Medium Grown": 943.56,
+    "Low Grown": 1268.66,
+    "Total": 1149.4
+   },
+   "volumes": {
+    "High Grown": 1040.0,
+    "Medium Grown": 882.0,
+    "Low Grown": 2381.0,
+    "Total": 4303.0
+   }
+  },
+  {
+   "date": "2026-07-01",
+   "prices": {
+    "High Grown": 1071.14,
+    "Medium Grown": 957.22,
+    "Low Grown": 1292.66,
+    "Total": 1183.94
+   },
+   "volumes": {
+    "High Grown": 1013.0,
+    "Medium Grown": 1025.0,
+    "Low Grown": 3190.0,
+    "Total": 5228.0
+   }
+  },
+  {
+   "date": "2026-07-08",
+   "prices": {
+    "High Grown": 1061.59,
+    "Medium Grown": 967.34,
+    "Low Grown": 1302.44,
+    "Total": 1187.21
+   },
+   "volumes": {
+    "High Grown": 1019.0,
+    "Medium Grown": 1024.0,
+    "Low Grown": 3088.0,
+    "Total": 5131.0
+   }
+  },
+  {
+   "date": "2026-07-15",
+   "prices": {
+    "High Grown": 1047.33,
+    "Medium Grown": 955.42,
+    "Low Grown": 1325.02,
+    "Total": 1197.2
+   },
+   "volumes": {
+    "High Grown": 975.0,
+    "Medium Grown": 960.0,
+    "Low Grown": 2959.0,
+    "Total": 4894.0
+   }
+  },
+  {
+   "date": "2026-07-22",
+   "prices": {
+    "High Grown": 1083.26,
+    "Medium Grown": 962.31,
+    "Low Grown": 1317.64,
+    "Total": 1198.79
+   },
+   "volumes": {
+    "High Grown": 806.0,
+    "Medium Grown": 814.0,
+    "Low Grown": 2404.0,
+    "Total": 4024.0
+   }
+  },
+  {
+   "date": "2026-07-28",
+   "prices": {
+    "High Grown": 1088.33,
+    "Medium Grown": 956.27,
+    "Low Grown": 1338.31,
+    "Total": 1218.56
+   },
+   "volumes": {
+    "High Grown": 867.0,
+    "Medium Grown": 894.0,
+    "Low Grown": 2900.0,
+    "Total": 4661.0
+   }
+  },
+  {
+   "date": "2026-08-05",
+   "prices": {
+    "High Grown": 1073.04,
+    "Medium Grown": 940.59,
+    "Low Grown": 1286.99,
+    "Total": 1181.35
+   },
+   "volumes": {
+    "High Grown": 924.0,
+    "Medium Grown": 884.0,
+    "Low Grown": 2962.0,
+    "Total": 4770.0
+   }
+  },
+  {
+   "date": "2026-08-12",
+   "prices": {
+    "High Grown": 1089.31,
+    "Medium Grown": 944.55,
+    "Low Grown": 1293.05,
+    "Total": 1195.82
+   },
+   "volumes": {
+    "High Grown": 865.0,
+    "Medium Grown": 802.0,
+    "Low Grown": 3020.0,
+    "Total": 4687.0
+   }
+  },
+  {
+   "date": "2026-08-18",
+   "prices": {
+    "High Grown": 1079.21,
+    "Medium Grown": 935.87,
+    "Low Grown": 1297.98,
+    "Total": 1200.33
+   },
+   "volumes": {
+    "High Grown": 730.0,
+    "Medium Grown": 698.0,
+    "Low Grown": 2796.0,
+    "Total": 4224.0
+   }
+  },
+  {
+   "date": "2026-08-25",
+   "prices": {
+    "High Grown": 1084.46,
+    "Medium Grown": 952.89,
+    "Low Grown": 1320.85,
+    "Total": 1215.87
+   },
+   "volumes": {
+    "High Grown": 733.0,
+    "Medium Grown": 765.0,
+    "Low Grown": 2835.0,
+    "Total": 4333.0
+   }
+  },
+  {
+   "date": "2026-09-02",
+   "prices": {
+    "High Grown": 1062.01,
+    "Medium Grown": 940.95,
+    "Low Grown": 1284.95,
+    "Total": 1188.32
+   },
+   "volumes": {
+    "High Grown": 723.0,
+    "Medium Grown": 756.0,
+    "Low Grown": 2881.0,
+    "Total": 4360.0
+   }
+  },
+  {
+   "date": "2026-09-09",
+   "prices": {
+    "High Grown": 1052.64,
+    "Medium Grown": 952.37,
+    "Low Grown": 1326.97,
+    "Total": 1217.03
+   },
+   "volumes": {
+    "High Grown": 692.0,
+    "Medium Grown": 748.0,
+    "Low Grown": 2836.0,
+    "Total": 4276.0
+   }
+  },
+  {
+   "date": "2026-09-16",
+   "prices": {
+    "High Grown": 1077.07,
+    "Medium Grown": 947.79,
+    "Low Grown": 1343.85,
+    "Total": 1233.0
+   },
+   "volumes": {
+    "High Grown": 785.0,
+    "Medium Grown": 713.0,
+    "Low Grown": 2939.0,
+    "Total": 4437.0
+   }
+  },
+  {
+   "date": "2026-09-23",
+   "prices": {
+    "High Grown": 1090.56,
+    "Medium Grown": 969.82,
+    "Low Grown": 1336.78,
+    "Total": 1237.88
+   },
+   "volumes": {
+    "High Grown": 674.0,
+    "Medium Grown": 651.0,
+    "Low Grown": 2770.0,
+    "Total": 4095.0
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "prices": {
+    "High Grown": 1130.24,
+    "Medium Grown": 978.63,
+    "Low Grown": 1366.2,
+    "Total": 1267.54
+   },
+   "volumes": {
+    "High Grown": 738.0,
+    "Medium Grown": 654.0,
+    "Low Grown": 2943.0,
+    "Total": 4335.0
+   }
+  },
+  {
+   "date": "2026-10-07",
+   "prices": {
+    "High Grown": 1130.87,
+    "Medium Grown": 978.46,
+    "Low Grown": 1329.5,
+    "Total": 1246.67
+   },
+   "volumes": {
+    "High Grown": 699.0,
+    "Medium Grown": 648.0,
+    "Low Grown": 3076.0,
+    "Total": 4423.0
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "prices": {
+    "High Grown": 1156.69,
+    "Medium Grown": 1021.83,
+    "Low Grown": 1342.12,
+    "Total": 1261.66
+   },
+   "volumes": {
+    "High Grown": 742.0,
+    "Medium Grown": 680.0,
+    "Low Grown": 2996.0,
+    "Total": 4418.0
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "prices": {
+    "High Grown": 1172.96,
+    "Medium Grown": 995.75,
+    "Low Grown": 1291.73,
+    "Total": 1221.1
+   },
+   "volumes": {
+    "High Grown": 780.0,
+    "Medium Grown": 703.0,
+    "Low Grown": 2775.0,
+    "Total": 4258.0
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "prices": {
+    "High Grown": 1181.07,
+    "Medium Grown": 1027.76,
+    "Low Grown": 1307.02,
+    "Total": 1237.84
+   },
+   "volumes": {
+    "High Grown": 813.0,
+    "Medium Grown": 713.0,
+    "Low Grown": 2839.0,
+    "Total": 4365.0
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "prices": {
+    "High Grown": 1174.33,
+    "Medium Grown": 998.93,
+    "Low Grown": 1266.82,
+    "Total": 1206.02
+   },
+   "volumes": {
+    "High Grown": 824.0,
+    "Medium Grown": 727.0,
+    "Low Grown": 2905.0,
+    "Total": 4456.0
+   }
+  }
+ ]
 }
