@@ -3,7 +3,7 @@
  "source_url": "https://www.forbestea.com/statistics-weekly-tea-auction-quantities-&-averages",
  "price_unit": "Rs/kg",
  "volume_unit": "'000 kg",
- "updated": "2026-12-07T20:50+00:00",
+ "updated": "2026-12-08T19:35+00:00",
  "entries": [
   {
    "date": "2025-01-08",
@@ -1158,6 +1158,66 @@
     "Medium Grown": 727.0,
     "Low Grown": 2905.0,
     "Total": 4456.0
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "prices": {
+    "High Grown": 1169.72,
+    "Medium Grown": 1010.51,
+    "Low Grown": 1299.02,
+    "Total": 1222.23
+   },
+   "volumes": {
+    "High Grown": 831.0,
+    "Medium Grown": 856.0,
+    "Low Grown": 2929.0,
+    "Total": 4616.0
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "prices": {
+    "High Grown": 1165.1,
+    "Medium Grown": 996.72,
+    "Low Grown": 1294.03,
+    "Total": 1213.54
+   },
+   "volumes": {
+    "High Grown": 946.0,
+    "Medium Grown": 864.0,
+    "Low Grown": 2897.0,
+    "Total": 4707.0
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "prices": {
+    "High Grown": 1149.28,
+    "Medium Grown": 998.45,
+    "Low Grown": 1295.76,
+    "Total": 1214.08
+   },
+   "volumes": {
+    "High Grown": 838.0,
+    "Medium Grown": 827.0,
+    "Low Grown": 2848.0,
+    "Total": 4514.0
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "prices": {
+    "High Grown": 1142.97,
+    "Medium Grown": 966.07,
+    "Low Grown": 1270.79,
+    "Total": 1198.3
+   },
+   "volumes": {
+    "High Grown": 665.0,
+    "Medium Grown": 791.0,
+    "Low Grown": 3037.0,
+    "Total": 4493.0
    }
   }
  ]
