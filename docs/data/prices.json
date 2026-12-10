@@ -3388,6 +3388,24 @@
       },
       "raw_ocr_text": "Public sale of 06/10/26\nRANGE AVERAGE\n\nLATEX CREPE 1X Ung - Ung Ung\nLATEX CREPE 1 Ung - Unq Ung\nLATEX CREPE 2 1,080.00 1,090.00 1,085.00\nLATEX CREPE 3 1,060.00 - 1,080.00 1,065.00\nLATEX CREPE 4 1,040.00 - 1,065.00 1,055.00\nSC.CR. 1X(BR) Ung - Unq Ung\nSC.CR. 2X(BR) Unq - Unq Unq\nSC.CR. 3X(BR) 926.00 - Nom 926.00\nSC.CR. 4X(BR) 925.00 - Nom 925.00\nFLAT BARK 925.00 - Nom 925.00\nSKIM CREPE Ung - Unq Ung\nRIBBED SMOKED SHEET 1 985.00 - Nom 985.00\nRIBBED SMOKED SHEET 2 Ung - Ung Ung\nRIBBED SMOKED SHEET 3 Ung - Unq Unq\nRIBBED SMOKED SHEET 4 Ung - Ung Ung\nRIBBED SMOKED SHEET 5 Ung - Unq Unq\n\nCREPE 30,675 kgs.\n\nSC.CR 7,800 Kgs. lots 111\n\nSKIM 12,800 Kgs.\n\nR.S.S. 1,250 kgs. lots 1\n",
       "needs_review": false
+    },
+    {
+      "date": "2026-12-08",
+      "source_image": "docs/data/images/2026-12-08.jpg",
+      "source_page": "https://www.rrisl.gov.lk/price_e.php?last=3",
+      "grades": {
+        "LATEX CREPE 1X": 1125.0,
+        "LATEX CREPE 1": 1115.0,
+        "LATEX CREPE 2": 970.0,
+        "LATEX CREPE 3": 940.0,
+        "LATEX CREPE 4": 935.0,
+        "SC.CR 2X(BR)": 900.0,
+        "SC.CR 3X(BR)": 875.0,
+        "SC.CR 4X(BR)": 870.0,
+        "SKIM CREPE": 873.0
+      },
+      "raw_ocr_text": "RUBBER AUCTION PRICES - SALE OF 08.12.2026\nRANGE (Rs.) AVERAGE\n{Rs.)\nLATEX CREPE 1x 1,125.00 - Nom 1,125.00\nLATEX CREPE 1 1,100.00 - 1,125.00 1,115.00\nLATEX CREPE 2 950.00 1,000.00 970.00\nLATEX CREPE 3 930.00 _ 945.00 940.00\nLATEX CREPE 4 925.00 ~ 970.00 935.00\nSC.CR. 1X{BR) Unq _ Unq Unq\nSC.CR. 2x(BR) 900.00 _ Nom 900.00\nSC.CR. 3X(BR) 870.00 _ 880.00 875.00\nSC.CR. 4X(BR) 870.00 _ Flat 870.00\nFLAT BARK Unq _ Ung Ung\nSKIM CREPE 870.00 _ 875.00 873.00\nRIBBED SMOKED SHEET 1 Unq _ Unq Unq\nRIBBED SMOKED SHEET 2 Unq _ Unq Unq\nRIBBED SMOKED SHEET 3 Unq _ Ung Unq\nRIBBED SMOKED SHEET 4 Unq _ Ung Unq\nRIBBED SMOKED SHEET 5 Unq _ Unq Ung\nCREPE 71,025 kgs\nSC.CR 10,900 kgs Lots 167\nSKIM 11,500 kgs\nR.S.S 1,896 kgs Lots 3\n",
+      "needs_review": false
     }
   ]
 }
