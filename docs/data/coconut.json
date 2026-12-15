@@ -1,7 +1,7 @@
 {
  "source": "Coconut Development Authority (CDA), Sri Lanka \u2014 daily price bulletin",
  "source_url": "https://www.cda.gov.lk/web/index.php?option=com_content&view=article&id=16&lang=en",
- "updated": "2026-12-13T22:55+00:00",
+ "updated": "2026-12-15T03:44+00:00",
  "auctions": [],
  "bulletins": [
   {
@@ -3505,6 +3505,138 @@
     "Desiccated coconut fine (Rs/kg)": 762.5,
     "Desiccated coconut medium (Rs/kg)": 825.0
    }
+  },
+  {
+   "date": "2026-11-26",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 190.0,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 125000.0,
+    "Copra (Rs/250kg)": 124375.0,
+    "Coconut oil wholesale (Rs/MT)": 845000.0,
+    "Desiccated coconut fine (Rs/kg)": 762.5,
+    "Desiccated coconut medium (Rs/kg)": 820.0
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 190.0,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 105000.0,
+    "Copra (Rs/250kg)": 118750.0,
+    "Coconut oil wholesale (Rs/MT)": 862500.0,
+    "Desiccated coconut fine (Rs/kg)": 725.0,
+    "Desiccated coconut medium (Rs/kg)": 762.5
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 105000.0,
+    "Copra (Rs/250kg)": 121875.0,
+    "Coconut oil wholesale (Rs/MT)": 862500.0,
+    "Desiccated coconut fine (Rs/kg)": 725.0,
+    "Desiccated coconut medium (Rs/kg)": 762.5
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 105000.0,
+    "Copra (Rs/250kg)": 121250.0,
+    "Coconut oil wholesale (Rs/MT)": 867500.0,
+    "Desiccated coconut fine (Rs/kg)": 725.0,
+    "Desiccated coconut medium (Rs/kg)": 775.0
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 105000.0,
+    "Copra (Rs/250kg)": 118750.0,
+    "Coconut oil wholesale (Rs/MT)": 855000.0,
+    "Desiccated coconut fine (Rs/kg)": 737.5,
+    "Desiccated coconut medium (Rs/kg)": 775.0
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 105000.0,
+    "Copra (Rs/250kg)": 118750.0,
+    "Coconut oil wholesale (Rs/MT)": 855000.0,
+    "Desiccated coconut fine (Rs/kg)": 737.5,
+    "Desiccated coconut medium (Rs/kg)": 775.0
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 105000.0,
+    "Copra (Rs/250kg)": 125000.0,
+    "Coconut oil wholesale (Rs/MT)": 845000.0,
+    "Desiccated coconut fine (Rs/kg)": 712.5,
+    "Desiccated coconut medium (Rs/kg)": 762.5
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 95000.0,
+    "Copra (Rs/250kg)": 125000.0,
+    "Coconut oil wholesale (Rs/MT)": 830000.0,
+    "Desiccated coconut fine (Rs/kg)": 687.5,
+    "Desiccated coconut medium (Rs/kg)": 775.0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 97500.0,
+    "Copra (Rs/250kg)": 120000.0,
+    "Coconut oil wholesale (Rs/MT)": 855000.0,
+    "Desiccated coconut fine (Rs/kg)": 712.5,
+    "Desiccated coconut medium (Rs/kg)": 737.5
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 97500.0,
+    "Copra (Rs/250kg)": 118750.0,
+    "Coconut oil wholesale (Rs/MT)": 855000.0,
+    "Desiccated coconut fine (Rs/kg)": 700.0,
+    "Desiccated coconut medium (Rs/kg)": 737.5
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 100000.0,
+    "Copra (Rs/250kg)": 118750.0,
+    "Coconut oil wholesale (Rs/MT)": 845000.0,
+    "Desiccated coconut fine (Rs/kg)": 712.5,
+    "Desiccated coconut medium (Rs/kg)": 737.5
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "values": {
+    "Wholesale large nut (Rs/nut)": 192.5,
+    "Farm-gate Kurunegala (Rs/1,000 nuts)": 102500.0,
+    "Copra (Rs/250kg)": 118750.0,
+    "Coconut oil wholesale (Rs/MT)": 860000.0,
+    "Desiccated coconut fine (Rs/kg)": 712.5,
+    "Desiccated coconut medium (Rs/kg)": 735.0
+   }
   }
  ],
  "processed": [
@@ -3542,6 +3674,15 @@
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/AUG/2026.08.25.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/AUG/2026.08.28.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/AUG/2026.08.31.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.01.xlsx_web_.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.02.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.03.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.04.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.07.xlsx_web_.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.08.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.09.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.12.11.xlsx_wev.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/DEC/2026.1210.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/FEB/2026.02.02.xlsx_web_1.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/FEB/2026.02.03.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/FEB/2026.02.05.xlsx_web.pdf",
@@ -3678,6 +3819,9 @@
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/NOV/2026.11.20.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/NOV/2026.11.23.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/NOV/2026.11.25.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/NOV/2026.11.26.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/NOV/2026.11.27.xlsx_web.pdf",
+  "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/NOV/2026.11.30.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/OCT/2026.10.01.xlsx_web_1.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/OCT/2026.10.02.xlsx_web.pdf",
   "https://www.cda.gov.lk/web/images/pdf/MARKET_DETAILS/2026/OCT/2026.10.05.xlsx_web.pdf",
